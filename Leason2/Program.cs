@@ -1,6 +1,18 @@
 ﻿Leason2.HMath _clsmath = new Leason2.HMath();
 
-Console.WriteLine( _clsmath.factorial(5));
-Console.WriteLine(_clsmath.Min(new int[] { 5, 6, 7, 8 }));
-Console.WriteLine( _clsmath.Max(new int[] { 5, 6, 7, 8 }));
-Console.WriteLine(_clsmath.Sum(new int[] { 5, 6, 7, 8 }));
+var count = int.Parse(Console.ReadLine());
+var array = new int[count];
+for (int i = 0; i < count; i++)
+    array [i] = int.Parse(Console.ReadLine());
+foreach (var elm in array)
+    Console.WriteLine(elm);
+
+
+Console.WriteLine("Факториал");
+Console.WriteLine(_clsmath.factorial(5));
+Console.WriteLine("Мин число");
+Console.WriteLine(_clsmath.Min(array));
+Console.WriteLine("Макс число");
+Console.WriteLine(_clsmath.Max(array));
+Console.WriteLine("Сумма");
+Console.WriteLine(_clsmath.Sum(array));

@@ -9,7 +9,7 @@ namespace Leason1
     public class MMath:Math
     {
 
-        void test()
+        public void test()
         {
             factorial(5);
             Min(new int[] { 5, 6, 9, 8 });

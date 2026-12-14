@@ -8,7 +8,7 @@ namespace Leason1
 {
     public class Math
     {
-        internal protected double Sum(int[] numbers) { 
+        public double Sum(int[] numbers) { 
             var result =0;
 
             foreach(var elm in numbers)
@@ -27,12 +27,17 @@ namespace Leason1
             return result;
         }
 
-        protected double Min(int[] numbers)
+        public double Min(int[] numbers)
         {
             var result = numbers[0];
 
             foreach (var elm in numbers)
-                result += elm;
+            {
+                if (elm < result)
+                {
+                    result = elm;
+                }
+            }
 
             return result;
         }
@@ -41,9 +46,10 @@ namespace Leason1
         {
             var result = 1;
             for (int i = number; i > 1; i--)
-                result += 1;
+                result *= i;
 
             return result;
         }
-    }
 }
+
+    }
